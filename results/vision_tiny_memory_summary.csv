@@ -1,0 +1,6 @@
+algo,median_kb,iqr_kb
+dinic,44956.0,242.0
+pr-noglobal,56544.0,146.0
+pr,57628.0,276.0
+bgl-bk,166492.0,722.0
+bgl-pr,184140.0,594.0

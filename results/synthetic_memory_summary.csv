@@ -1,0 +1,9 @@
+algo,median_kb,iqr_kb
+bgl-bk,16748.0,0.0
+bgl-pr,16748.0,0.0
+dinic,16748.0,0.0
+ek,16748.0,0.0
+pr,16748.0,0.0
+pr-nogap,16748.0,0.0
+pr-noglobal,16748.0,0.0
+pr-plain,16748.0,0.0
