@@ -1,0 +1,19 @@
+# Compiled executable
+/maxflow
+
+# Large external benchmark data
+/data/vision/
+/data/vision_small/
+/data/vision_tiny/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.backup
+*~
+
+# Temporary files
+*.tmp
+.DS_Store
